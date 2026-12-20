@@ -1,0 +1,383 @@
+series,x,y
+SpectraSim (boundary-layer losses: auto),100,0.732
+SpectraSim (boundary-layer losses: auto),110,0.71
+SpectraSim (boundary-layer losses: auto),120,0.692
+SpectraSim (boundary-layer losses: auto),130,0.679
+SpectraSim (boundary-layer losses: auto),140,0.671
+SpectraSim (boundary-layer losses: auto),150,0.667
+SpectraSim (boundary-layer losses: auto),160,0.668
+SpectraSim (boundary-layer losses: auto),170,0.673
+SpectraSim (boundary-layer losses: auto),180,0.684
+SpectraSim (boundary-layer losses: auto),190,0.699
+SpectraSim (boundary-layer losses: auto),200,0.719
+SpectraSim (boundary-layer losses: auto),210,0.744
+SpectraSim (boundary-layer losses: auto),220,0.773
+SpectraSim (boundary-layer losses: auto),230,0.805
+SpectraSim (boundary-layer losses: auto),240,0.84
+SpectraSim (boundary-layer losses: auto),250,0.874
+SpectraSim (boundary-layer losses: auto),260,0.906
+SpectraSim (boundary-layer losses: auto),270,0.932
+SpectraSim (boundary-layer losses: auto),280,0.948
+SpectraSim (boundary-layer losses: auto),290,0.952
+SpectraSim (boundary-layer losses: auto),300,0.942
+SpectraSim (boundary-layer losses: auto),310,0.917
+SpectraSim (boundary-layer losses: auto),320,0.88
+SpectraSim (boundary-layer losses: auto),330,0.835
+SpectraSim (boundary-layer losses: auto),340,0.786
+SpectraSim (boundary-layer losses: auto),350,0.736
+SpectraSim (boundary-layer losses: auto),360,0.689
+SpectraSim (boundary-layer losses: auto),370,0.646
+SpectraSim (boundary-layer losses: auto),380,0.61
+SpectraSim (boundary-layer losses: auto),390,0.582
+SpectraSim (boundary-layer losses: auto),400,0.561
+SpectraSim (boundary-layer losses: auto),410,0.548
+SpectraSim (boundary-layer losses: auto),420,0.544
+SpectraSim (boundary-layer losses: auto),430,0.549
+SpectraSim (boundary-layer losses: auto),440,0.566
+SpectraSim (boundary-layer losses: auto),450,0.594
+SpectraSim (boundary-layer losses: auto),460,0.635
+SpectraSim (boundary-layer losses: auto),470,0.689
+SpectraSim (boundary-layer losses: auto),480,0.751
+SpectraSim (boundary-layer losses: auto),490,0.808
+SpectraSim (boundary-layer losses: auto),500,0.834
+SpectraSim (boundary-layer losses: auto),510,0.804
+SpectraSim (boundary-layer losses: auto),520,0.711
+SpectraSim (boundary-layer losses: auto),530,0.585
+SpectraSim (boundary-layer losses: auto),540,0.464
+SpectraSim (boundary-layer losses: auto),550,0.368
+SpectraSim (boundary-layer losses: auto),560,0.302
+SpectraSim (boundary-layer losses: auto),570,0.265
+SpectraSim (boundary-layer losses: auto),580,0.255
+SpectraSim (boundary-layer losses: auto),590,0.277
+SpectraSim (boundary-layer losses: auto),600,0.306
+SpectraSim (boundary-layer losses: auto),610,0.185
+SpectraSim (boundary-layer losses: auto),620,0.051
+SpectraSim (boundary-layer losses: auto),630,0.013
+SpectraSim (boundary-layer losses: auto),640,0.003
+SpectraSim (boundary-layer losses: auto),650,0.001
+SpectraSim (boundary-layer losses: auto),660,0
+SpectraSim (boundary-layer losses: auto),670,0
+SpectraSim (boundary-layer losses: auto),680,0
+SpectraSim (boundary-layer losses: auto),690,0
+SpectraSim (boundary-layer losses: auto),700,0
+SpectraSim (boundary-layer losses: auto),710,0
+SpectraSim (boundary-layer losses: auto),720,0
+SpectraSim (boundary-layer losses: auto),730,0
+SpectraSim (boundary-layer losses: auto),740,0
+SpectraSim (boundary-layer losses: auto),750,0
+SpectraSim (boundary-layer losses: auto),760,0
+SpectraSim (boundary-layer losses: auto),770,0
+SpectraSim (boundary-layer losses: auto),780,0
+SpectraSim (boundary-layer losses: auto),790,0.001
+SpectraSim (boundary-layer losses: auto),800,0
+SpectraSim (boundary-layer losses: auto),810,0
+SpectraSim (boundary-layer losses: auto),820,0
+SpectraSim (boundary-layer losses: auto),830,0
+SpectraSim (boundary-layer losses: auto),840,0
+SpectraSim (boundary-layer losses: auto),850,0
+SpectraSim (boundary-layer losses: auto),860,0
+SpectraSim (boundary-layer losses: auto),870,0
+SpectraSim (boundary-layer losses: auto),880,0
+SpectraSim (boundary-layer losses: auto),890,0
+SpectraSim (boundary-layer losses: auto),900,0
+SpectraSim (boundary-layer losses: auto),910,0
+SpectraSim (boundary-layer losses: auto),920,0
+SpectraSim (boundary-layer losses: auto),930,0
+SpectraSim (boundary-layer losses: auto),940,0
+SpectraSim (boundary-layer losses: auto),950,0
+SpectraSim (boundary-layer losses: auto),960,0
+SpectraSim (boundary-layer losses: auto),970,0
+SpectraSim (boundary-layer losses: auto),980,0
+SpectraSim (boundary-layer losses: auto),990,0
+SpectraSim (boundary-layer losses: auto),1000,0
+SpectraSim (boundary-layer losses: auto),1010,0
+SpectraSim (boundary-layer losses: auto),1020,0.001
+SpectraSim (boundary-layer losses: auto),1030,0.001
+SpectraSim (boundary-layer losses: auto),1040,0
+SpectraSim (boundary-layer losses: auto),1050,0
+SpectraSim (boundary-layer losses: auto),1060,0
+SpectraSim (boundary-layer losses: auto),1070,0
+SpectraSim (boundary-layer losses: auto),1080,0
+SpectraSim (boundary-layer losses: auto),1090,0
+SpectraSim (boundary-layer losses: auto),1100,0
+SpectraSim (boundary-layer losses: auto),1110,0
+SpectraSim (boundary-layer losses: auto),1120,0
+SpectraSim (boundary-layer losses: auto),1130,0
+SpectraSim (boundary-layer losses: auto),1140,0
+SpectraSim (boundary-layer losses: auto),1150,0
+SpectraSim (boundary-layer losses: auto),1160,0
+SpectraSim (boundary-layer losses: auto),1170,0
+SpectraSim (boundary-layer losses: auto),1180,0
+SpectraSim (boundary-layer losses: auto),1190,0
+SpectraSim (boundary-layer losses: auto),1200,0
+SpectraSim (boundary-layer losses: auto),1210,0
+SpectraSim (boundary-layer losses: auto),1220,0
+SpectraSim (boundary-layer losses: auto),1230,0
+SpectraSim (boundary-layer losses: auto),1240,0
+SpectraSim (boundary-layer losses: auto),1250,0
+SpectraSim (boundary-layer losses: auto),1260,0
+SpectraSim (boundary-layer losses: auto),1270,0
+SpectraSim (boundary-layer losses: auto),1280,0
+SpectraSim (boundary-layer losses: auto),1290,0
+SpectraSim (boundary-layer losses: auto),1300,0
+SpectraSim (boundary-layer losses: auto),1310,0
+SpectraSim (boundary-layer losses: auto),1320,0
+SpectraSim (boundary-layer losses: auto),1330,0
+SpectraSim (boundary-layer losses: auto),1340,0
+SpectraSim (boundary-layer losses: auto),1350,0
+SpectraSim (boundary-layer losses: auto),1360,0
+SpectraSim (boundary-layer losses: auto),1370,0.001
+SpectraSim (boundary-layer losses: auto),1380,0.002
+SpectraSim (boundary-layer losses: auto),1390,0.006
+SpectraSim (boundary-layer losses: auto),1400,0.01
+SpectraSim (boundary-layer losses: auto),1410,0.003
+SpectraSim (boundary-layer losses: auto),1420,0.001
+SpectraSim (boundary-layer losses: auto),1430,0
+SpectraSim (boundary-layer losses: auto),1440,0
+SpectraSim (boundary-layer losses: auto),1450,0
+SpectraSim (boundary-layer losses: auto),1460,0
+SpectraSim (boundary-layer losses: auto),1470,0
+SpectraSim (boundary-layer losses: auto),1480,0
+SpectraSim (boundary-layer losses: auto),1490,0
+SpectraSim (boundary-layer losses: auto),1500,0
+SpectraSim (boundary-layer losses: auto),1510,0
+SpectraSim (boundary-layer losses: auto),1520,0
+SpectraSim (boundary-layer losses: auto),1530,0
+SpectraSim (boundary-layer losses: auto),1540,0
+SpectraSim (boundary-layer losses: auto),1550,0
+SpectraSim (boundary-layer losses: auto),1560,0
+SpectraSim (boundary-layer losses: auto),1570,0
+SpectraSim (boundary-layer losses: auto),1580,0
+SpectraSim (boundary-layer losses: auto),1590,0
+SpectraSim (boundary-layer losses: auto),1600,0
+SpectraSim (boundary-layer losses: auto),1610,0
+SpectraSim (boundary-layer losses: auto),1620,0
+SpectraSim (boundary-layer losses: auto),1630,0
+SpectraSim (boundary-layer losses: auto),1640,0
+SpectraSim (boundary-layer losses: auto),1650,0
+SpectraSim (boundary-layer losses: auto),1660,0
+SpectraSim (boundary-layer losses: auto),1670,0
+SpectraSim (boundary-layer losses: auto),1680,0
+SpectraSim (boundary-layer losses: auto),1690,0
+SpectraSim (boundary-layer losses: auto),1700,0
+SpectraSim (boundary-layer losses: auto),1710,0
+SpectraSim (boundary-layer losses: auto),1720,0
+SpectraSim (boundary-layer losses: auto),1730,0
+SpectraSim (boundary-layer losses: auto),1740,0
+SpectraSim (boundary-layer losses: auto),1750,0
+SpectraSim (boundary-layer losses: auto),1760,0
+SpectraSim (boundary-layer losses: auto),1770,0
+SpectraSim (boundary-layer losses: auto),1780,0
+SpectraSim (boundary-layer losses: auto),1790,0
+SpectraSim (boundary-layer losses: auto),1800,0
+SpectraSim (boundary-layer losses: auto),1810,0
+SpectraSim (boundary-layer losses: auto),1820,0
+SpectraSim (boundary-layer losses: auto),1830,0
+SpectraSim (boundary-layer losses: auto),1840,0
+SpectraSim (boundary-layer losses: auto),1850,0
+SpectraSim (boundary-layer losses: auto),1860,0
+SpectraSim (boundary-layer losses: auto),1870,0
+SpectraSim (boundary-layer losses: auto),1880,0.001
+SpectraSim (boundary-layer losses: auto),1890,0.001
+SpectraSim (boundary-layer losses: auto),1900,0.001
+SpectraSim (boundary-layer losses: auto),1910,0.002
+SpectraSim (boundary-layer losses: auto),1920,0.002
+SpectraSim (boundary-layer losses: auto),1930,0.002
+SpectraSim (boundary-layer losses: auto),1940,0.002
+SpectraSim (boundary-layer losses: auto),1950,0.001
+SpectraSim (boundary-layer losses: auto),1960,0.001
+SpectraSim (boundary-layer losses: auto),1970,0
+SpectraSim (boundary-layer losses: auto),1980,0
+SpectraSim (boundary-layer losses: auto),1990,0
+SpectraSim (boundary-layer losses: auto),2000,0.001
+"SpectraSim, lossless walls",100,0.749
+"SpectraSim, lossless walls",110,0.727
+"SpectraSim, lossless walls",120,0.709
+"SpectraSim, lossless walls",130,0.696
+"SpectraSim, lossless walls",140,0.687
+"SpectraSim, lossless walls",150,0.683
+"SpectraSim, lossless walls",160,0.684
+"SpectraSim, lossless walls",170,0.689
+"SpectraSim, lossless walls",180,0.7
+"SpectraSim, lossless walls",190,0.716
+"SpectraSim, lossless walls",200,0.737
+"SpectraSim, lossless walls",210,0.763
+"SpectraSim, lossless walls",220,0.793
+"SpectraSim, lossless walls",230,0.828
+"SpectraSim, lossless walls",240,0.865
+"SpectraSim, lossless walls",250,0.903
+"SpectraSim, lossless walls",260,0.939
+"SpectraSim, lossless walls",270,0.97
+"SpectraSim, lossless walls",280,0.991
+"SpectraSim, lossless walls",290,1
+"SpectraSim, lossless walls",300,0.993
+"SpectraSim, lossless walls",310,0.972
+"SpectraSim, lossless walls",320,0.936
+"SpectraSim, lossless walls",330,0.891
+"SpectraSim, lossless walls",340,0.84
+"SpectraSim, lossless walls",350,0.787
+"SpectraSim, lossless walls",360,0.737
+"SpectraSim, lossless walls",370,0.691
+"SpectraSim, lossless walls",380,0.652
+"SpectraSim, lossless walls",390,0.621
+"SpectraSim, lossless walls",400,0.597
+"SpectraSim, lossless walls",410,0.583
+"SpectraSim, lossless walls",420,0.578
+"SpectraSim, lossless walls",430,0.583
+"SpectraSim, lossless walls",440,0.601
+"SpectraSim, lossless walls",450,0.631
+"SpectraSim, lossless walls",460,0.678
+"SpectraSim, lossless walls",470,0.742
+"SpectraSim, lossless walls",480,0.822
+"SpectraSim, lossless walls",490,0.909
+"SpectraSim, lossless walls",500,0.976
+"SpectraSim, lossless walls",510,0.982
+"SpectraSim, lossless walls",520,0.9
+"SpectraSim, lossless walls",530,0.755
+"SpectraSim, lossless walls",540,0.599
+"SpectraSim, lossless walls",550,0.471
+"SpectraSim, lossless walls",560,0.38
+"SpectraSim, lossless walls",570,0.327
+"SpectraSim, lossless walls",580,0.312
+"SpectraSim, lossless walls",590,0.349
+"SpectraSim, lossless walls",600,0.496
+"SpectraSim, lossless walls",610,0.624
+"SpectraSim, lossless walls",620,0.172
+"SpectraSim, lossless walls",630,0.035
+"SpectraSim, lossless walls",640,0.009
+"SpectraSim, lossless walls",650,0.002
+"SpectraSim, lossless walls",660,0.001
+"SpectraSim, lossless walls",670,0
+"SpectraSim, lossless walls",680,0
+"SpectraSim, lossless walls",690,0
+"SpectraSim, lossless walls",700,0
+"SpectraSim, lossless walls",710,0
+"SpectraSim, lossless walls",720,0
+"SpectraSim, lossless walls",730,0
+"SpectraSim, lossless walls",740,0
+"SpectraSim, lossless walls",750,0
+"SpectraSim, lossless walls",760,0
+"SpectraSim, lossless walls",770,0
+"SpectraSim, lossless walls",780,0
+"SpectraSim, lossless walls",790,0.001
+"SpectraSim, lossless walls",800,0.006
+"SpectraSim, lossless walls",810,0
+"SpectraSim, lossless walls",820,0
+"SpectraSim, lossless walls",830,0
+"SpectraSim, lossless walls",840,0
+"SpectraSim, lossless walls",850,0
+"SpectraSim, lossless walls",860,0
+"SpectraSim, lossless walls",870,0
+"SpectraSim, lossless walls",880,0
+"SpectraSim, lossless walls",890,0
+"SpectraSim, lossless walls",900,0
+"SpectraSim, lossless walls",910,0
+"SpectraSim, lossless walls",920,0
+"SpectraSim, lossless walls",930,0
+"SpectraSim, lossless walls",940,0
+"SpectraSim, lossless walls",950,0
+"SpectraSim, lossless walls",960,0
+"SpectraSim, lossless walls",970,0
+"SpectraSim, lossless walls",980,0
+"SpectraSim, lossless walls",990,0
+"SpectraSim, lossless walls",1000,0
+"SpectraSim, lossless walls",1010,0
+"SpectraSim, lossless walls",1020,0.001
+"SpectraSim, lossless walls",1030,0.649
+"SpectraSim, lossless walls",1040,0
+"SpectraSim, lossless walls",1050,0
+"SpectraSim, lossless walls",1060,0
+"SpectraSim, lossless walls",1070,0
+"SpectraSim, lossless walls",1080,0
+"SpectraSim, lossless walls",1090,0
+"SpectraSim, lossless walls",1100,0
+"SpectraSim, lossless walls",1110,0
+"SpectraSim, lossless walls",1120,0
+"SpectraSim, lossless walls",1130,0
+"SpectraSim, lossless walls",1140,0
+"SpectraSim, lossless walls",1150,0
+"SpectraSim, lossless walls",1160,0
+"SpectraSim, lossless walls",1170,0
+"SpectraSim, lossless walls",1180,0
+"SpectraSim, lossless walls",1190,0
+"SpectraSim, lossless walls",1200,0
+"SpectraSim, lossless walls",1210,0
+"SpectraSim, lossless walls",1220,0
+"SpectraSim, lossless walls",1230,0
+"SpectraSim, lossless walls",1240,0
+"SpectraSim, lossless walls",1250,0
+"SpectraSim, lossless walls",1260,0
+"SpectraSim, lossless walls",1270,0
+"SpectraSim, lossless walls",1280,0
+"SpectraSim, lossless walls",1290,0
+"SpectraSim, lossless walls",1300,0
+"SpectraSim, lossless walls",1310,0
+"SpectraSim, lossless walls",1320,0
+"SpectraSim, lossless walls",1330,0
+"SpectraSim, lossless walls",1340,0
+"SpectraSim, lossless walls",1350,0
+"SpectraSim, lossless walls",1360,0
+"SpectraSim, lossless walls",1370,0.001
+"SpectraSim, lossless walls",1380,0.001
+"SpectraSim, lossless walls",1390,0.004
+"SpectraSim, lossless walls",1400,0.028
+"SpectraSim, lossless walls",1410,0.039
+"SpectraSim, lossless walls",1420,0.004
+"SpectraSim, lossless walls",1430,0.001
+"SpectraSim, lossless walls",1440,0
+"SpectraSim, lossless walls",1450,0
+"SpectraSim, lossless walls",1460,0
+"SpectraSim, lossless walls",1470,0
+"SpectraSim, lossless walls",1480,0
+"SpectraSim, lossless walls",1490,0
+"SpectraSim, lossless walls",1500,0.001
+"SpectraSim, lossless walls",1510,0.002
+"SpectraSim, lossless walls",1520,0.001
+"SpectraSim, lossless walls",1530,0
+"SpectraSim, lossless walls",1540,0
+"SpectraSim, lossless walls",1550,0
+"SpectraSim, lossless walls",1560,0
+"SpectraSim, lossless walls",1570,0
+"SpectraSim, lossless walls",1580,0
+"SpectraSim, lossless walls",1590,0
+"SpectraSim, lossless walls",1600,0
+"SpectraSim, lossless walls",1610,0
+"SpectraSim, lossless walls",1620,0
+"SpectraSim, lossless walls",1630,0
+"SpectraSim, lossless walls",1640,0
+"SpectraSim, lossless walls",1650,0
+"SpectraSim, lossless walls",1660,0
+"SpectraSim, lossless walls",1670,0
+"SpectraSim, lossless walls",1680,0
+"SpectraSim, lossless walls",1690,0
+"SpectraSim, lossless walls",1700,0
+"SpectraSim, lossless walls",1710,0
+"SpectraSim, lossless walls",1720,0
+"SpectraSim, lossless walls",1730,0
+"SpectraSim, lossless walls",1740,0
+"SpectraSim, lossless walls",1750,0.001
+"SpectraSim, lossless walls",1760,0.001
+"SpectraSim, lossless walls",1770,0.001
+"SpectraSim, lossless walls",1780,0.001
+"SpectraSim, lossless walls",1790,0
+"SpectraSim, lossless walls",1800,0
+"SpectraSim, lossless walls",1810,0
+"SpectraSim, lossless walls",1820,0
+"SpectraSim, lossless walls",1830,0
+"SpectraSim, lossless walls",1840,0
+"SpectraSim, lossless walls",1850,0
+"SpectraSim, lossless walls",1860,0
+"SpectraSim, lossless walls",1870,0
+"SpectraSim, lossless walls",1880,0.001
+"SpectraSim, lossless walls",1890,0.001
+"SpectraSim, lossless walls",1900,0.002
+"SpectraSim, lossless walls",1910,0.002
+"SpectraSim, lossless walls",1920,0.003
+"SpectraSim, lossless walls",1930,0.003
+"SpectraSim, lossless walls",1940,0.003
+"SpectraSim, lossless walls",1950,0.003
+"SpectraSim, lossless walls",1960,0.002
+"SpectraSim, lossless walls",1970,0.001
+"SpectraSim, lossless walls",1980,0
+"SpectraSim, lossless walls",1990,0
+"SpectraSim, lossless walls",2000,0

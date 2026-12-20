@@ -1,0 +1,21 @@
+series,x,y
+"SpectraSim, 1.2 m of duct, all duct modes",500,32.5
+"SpectraSim, 1.2 m of duct, all duct modes",630,31.22
+"SpectraSim, 1.2 m of duct, all duct modes",800,31.86
+"SpectraSim, 1.2 m of duct, all duct modes",1000,34.02
+"SpectraSim, 1.2 m of duct, all duct modes",1250,35.11
+"SpectraSim, 1.2 m of duct, all duct modes",1600,36.63
+"SpectraSim, 1.2 m of duct, all duct modes",2000,38.04
+"SpectraSim, 1.2 m of duct, all duct modes",2500,39.61
+"SpectraSim, 1.2 m of duct, all duct modes",3150,41.13
+"SpectraSim, 1.2 m of duct, all duct modes",4000,42.76
+"SpectraSim, full length, plane wave",50,31.71
+"SpectraSim, full length, plane wave",63,26.64
+"SpectraSim, full length, plane wave",80,21.45
+"SpectraSim, full length, plane wave",100,22.97
+"SpectraSim, full length, plane wave",125,25.13
+"SpectraSim, full length, plane wave",160,26.33
+"SpectraSim, full length, plane wave",200,26.42
+"SpectraSim, full length, plane wave",250,26.94
+"SpectraSim, full length, plane wave",315,28.53
+"SpectraSim, full length, plane wave",400,30.75

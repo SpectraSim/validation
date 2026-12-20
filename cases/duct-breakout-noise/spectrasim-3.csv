@@ -1,0 +1,231 @@
+series,x,y
+"SpectraSim 3-D, 2 m of duct",100,64.76
+"SpectraSim 3-D, 2 m of duct",150,60.07
+"SpectraSim 3-D, 2 m of duct",200,56.73
+"SpectraSim 3-D, 2 m of duct",250,53.9
+"SpectraSim 3-D, 2 m of duct",300,51.71
+"SpectraSim 3-D, 2 m of duct",350,49.72
+"SpectraSim 3-D, 2 m of duct",400,47.72
+"SpectraSim 3-D, 2 m of duct",450,42.89
+"SpectraSim 3-D, 2 m of duct",500,43.18
+"SpectraSim 3-D, 2 m of duct",550,42.55
+"SpectraSim 3-D, 2 m of duct",600,42.13
+"SpectraSim 3-D, 2 m of duct",650,41.23
+"SpectraSim 3-D, 2 m of duct",700,39.83
+"SpectraSim 3-D, 2 m of duct",750,38.19
+"SpectraSim 3-D, 2 m of duct",800,34.88
+"SpectraSim 3-D, 2 m of duct",850,35.44
+"SpectraSim 3-D, 2 m of duct",900,34.84
+"SpectraSim 3-D, 2 m of duct",950,34.04
+"SpectraSim 3-D, 2 m of duct",1000,33.76
+"SpectraSim 3-D, 2 m of duct",1050,32.89
+"SpectraSim 3-D, 2 m of duct",1100,31.24
+"SpectraSim 3-D, 2 m of duct",1150,28.18
+"SpectraSim 3-D, 2 m of duct",1200,27.88
+"SpectraSim 3-D, 2 m of duct",1250,26.32
+"SpectraSim 3-D, 2 m of duct",1300,25.89
+"SpectraSim 3-D, 2 m of duct",1350,24.49
+"SpectraSim 3-D, 2 m of duct",1400,22.42
+"SpectraSim 3-D, 2 m of duct",1450,20.72
+"SpectraSim 3-D, 2 m of duct",1500,15.14
+"SpectraSim 3-D, 2 m of duct",1550,12.53
+"SpectraSim 3-D, 2 m of duct",1600,4.34
+"SpectraSim 3-D, 2 m of duct",1650,2.62
+"SpectraSim 3-D, 2 m of duct",1700,11.43
+"SpectraSim 3-D, 2 m of duct",1750,16.16
+"SpectraSim 3-D, 2 m of duct",1800,18.93
+"SpectraSim 3-D, 2 m of duct",1850,19.26
+"SpectraSim 3-D, 2 m of duct",1900,21.87
+"SpectraSim 3-D, 2 m of duct",1950,23.63
+"SpectraSim 3-D, 2 m of duct",2000,24.99
+Cross-section model,100,63.227
+Cross-section model,110,62.091
+Cross-section model,120,61.055
+Cross-section model,130,60.103
+Cross-section model,140,59.22
+Cross-section model,150,58.395
+Cross-section model,160,57.619
+Cross-section model,170,56.885
+Cross-section model,180,56.188
+Cross-section model,190,55.525
+Cross-section model,200,54.893
+Cross-section model,210,54.291
+Cross-section model,220,53.717
+Cross-section model,230,53.169
+Cross-section model,240,52.647
+Cross-section model,250,52.147
+Cross-section model,260,51.667
+Cross-section model,270,51.203
+Cross-section model,280,50.753
+Cross-section model,290,50.314
+Cross-section model,300,49.884
+Cross-section model,310,49.461
+Cross-section model,320,49.046
+Cross-section model,330,48.638
+Cross-section model,340,48.239
+Cross-section model,350,47.848
+Cross-section model,360,47.465
+Cross-section model,370,47.086
+Cross-section model,380,46.703
+Cross-section model,390,46.286
+Cross-section model,400,45.722
+Cross-section model,410,43.966
+Cross-section model,420,35.696
+Cross-section model,430,40.915
+Cross-section model,440,42.157
+Cross-section model,450,42.961
+Cross-section model,460,43.36
+Cross-section model,470,43.424
+Cross-section model,480,43.281
+Cross-section model,490,43.04
+Cross-section model,500,42.772
+Cross-section model,510,42.513
+Cross-section model,520,42.282
+Cross-section model,530,42.087
+Cross-section model,540,41.928
+Cross-section model,550,41.802
+Cross-section model,560,41.697
+Cross-section model,570,41.605
+Cross-section model,580,41.514
+Cross-section model,590,41.413
+Cross-section model,600,41.296
+Cross-section model,610,41.159
+Cross-section model,620,41.001
+Cross-section model,630,40.822
+Cross-section model,640,40.623
+Cross-section model,650,40.406
+Cross-section model,660,40.17
+Cross-section model,670,39.917
+Cross-section model,680,39.646
+Cross-section model,690,39.359
+Cross-section model,700,39.059
+Cross-section model,710,38.75
+Cross-section model,720,38.436
+Cross-section model,730,38.121
+Cross-section model,740,37.81
+Cross-section model,750,37.507
+Cross-section model,760,37.135
+Cross-section model,770,30.344
+Cross-section model,780,33.112
+Cross-section model,790,34.395
+Cross-section model,800,34.778
+Cross-section model,810,34.903
+Cross-section model,820,35.026
+Cross-section model,830,35.154
+Cross-section model,840,35.259
+Cross-section model,850,35.32
+Cross-section model,860,35.318
+Cross-section model,870,35.232
+Cross-section model,880,35.066
+Cross-section model,890,34.84
+Cross-section model,900,34.591
+Cross-section model,910,34.348
+Cross-section model,920,34.132
+Cross-section model,930,33.947
+Cross-section model,940,33.793
+Cross-section model,950,33.663
+Cross-section model,960,33.552
+Cross-section model,970,33.455
+Cross-section model,980,33.365
+Cross-section model,990,33.276
+Cross-section model,1000,33.178
+Cross-section model,1010,33.06
+Cross-section model,1020,32.912
+Cross-section model,1030,32.728
+Cross-section model,1040,32.504
+Cross-section model,1050,32.244
+Cross-section model,1060,31.952
+Cross-section model,1070,31.636
+Cross-section model,1080,31.301
+Cross-section model,1090,30.945
+Cross-section model,1100,30.559
+Cross-section model,1110,29.73
+Cross-section model,1120,24.507
+Cross-section model,1130,26.69
+Cross-section model,1140,27.656
+Cross-section model,1150,28.002
+Cross-section model,1160,28.056
+Cross-section model,1170,27.914
+Cross-section model,1180,27.815
+Cross-section model,1190,27.792
+Cross-section model,1200,27.713
+Cross-section model,1210,27.483
+Cross-section model,1220,27.135
+Cross-section model,1230,26.761
+Cross-section model,1240,26.433
+Cross-section model,1250,26.18
+Cross-section model,1260,26.004
+Cross-section model,1270,25.894
+Cross-section model,1280,25.828
+Cross-section model,1290,25.775
+Cross-section model,1300,25.694
+Cross-section model,1310,25.547
+Cross-section model,1320,25.312
+Cross-section model,1330,24.991
+Cross-section model,1340,24.605
+Cross-section model,1350,24.181
+Cross-section model,1360,23.744
+Cross-section model,1370,23.308
+Cross-section model,1380,22.879
+Cross-section model,1390,22.46
+Cross-section model,1400,22.054
+Cross-section model,1410,21.665
+Cross-section model,1420,21.293
+Cross-section model,1430,20.922
+Cross-section model,1440,20.456
+Cross-section model,1450,19.198
+Cross-section model,1460,17.554
+Cross-section model,1470,13.528
+Cross-section model,1480,15.256
+Cross-section model,1490,15.07
+Cross-section model,1500,15.367
+Cross-section model,1510,15.319
+Cross-section model,1520,14.714
+Cross-section model,1530,13.979
+Cross-section model,1540,13.187
+Cross-section model,1550,12.284
+Cross-section model,1560,11.254
+Cross-section model,1570,10.048
+Cross-section model,1580,8.572
+Cross-section model,1590,6.758
+Cross-section model,1600,4.593
+Cross-section model,1610,2.285
+Cross-section model,1620,1.11
+Cross-section model,1630,0.475
+Cross-section model,1640,1.371
+Cross-section model,1650,3.666
+Cross-section model,1660,5.774
+Cross-section model,1670,7.531
+Cross-section model,1680,8.982
+Cross-section model,1690,9.839
+Cross-section model,1700,11.083
+Cross-section model,1710,12.27
+Cross-section model,1720,13.304
+Cross-section model,1730,14.25
+Cross-section model,1740,15.12
+Cross-section model,1750,15.904
+Cross-section model,1760,16.585
+Cross-section model,1770,17.151
+Cross-section model,1780,17.594
+Cross-section model,1790,17.89
+Cross-section model,1800,18.124
+Cross-section model,1810,13.085
+Cross-section model,1820,16.233
+Cross-section model,1830,17.684
+Cross-section model,1840,18.274
+Cross-section model,1850,19.277
+Cross-section model,1860,19.943
+Cross-section model,1870,20.41
+Cross-section model,1880,20.862
+Cross-section model,1890,21.302
+Cross-section model,1900,21.784
+Cross-section model,1910,22.274
+Cross-section model,1920,22.67
+Cross-section model,1930,22.952
+Cross-section model,1940,23.19
+Cross-section model,1950,23.437
+Cross-section model,1960,23.698
+Cross-section model,1970,23.964
+Cross-section model,1980,24.239
+Cross-section model,1990,24.529
+Cross-section model,2000,24.828

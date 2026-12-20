@@ -1,0 +1,799 @@
+series,x,y
+"SpectraSim, plane wave",10,0.14
+"SpectraSim, plane wave",15,0.31
+"SpectraSim, plane wave",20,0.52
+"SpectraSim, plane wave",25,0.81
+"SpectraSim, plane wave",30,1.3
+"SpectraSim, plane wave",35,2.26
+"SpectraSim, plane wave",40,4.39
+"SpectraSim, plane wave",45,9.28
+"SpectraSim, plane wave",50,28.35
+"SpectraSim, plane wave",55,12.19
+"SpectraSim, plane wave",60,6.37
+"SpectraSim, plane wave",65,3.49
+"SpectraSim, plane wave",70,1.78
+"SpectraSim, plane wave",75,0.79
+"SpectraSim, plane wave",80,0.31
+"SpectraSim, plane wave",85,0.2
+"SpectraSim, plane wave",90,0.29
+"SpectraSim, plane wave",95,0.46
+"SpectraSim, plane wave",100,0.61
+"SpectraSim, plane wave",105,0.69
+"SpectraSim, plane wave",110,0.68
+"SpectraSim, plane wave",115,0.62
+"SpectraSim, plane wave",120,0.58
+"SpectraSim, plane wave",125,0.76
+"SpectraSim, plane wave",130,1.42
+"SpectraSim, plane wave",135,2.9
+"SpectraSim, plane wave",140,5.52
+"SpectraSim, plane wave",145,10
+"SpectraSim, plane wave",150,20.79
+"SpectraSim, plane wave",155,16.56
+"SpectraSim, plane wave",160,7.9
+"SpectraSim, plane wave",165,3.84
+"SpectraSim, plane wave",170,1.83
+"SpectraSim, plane wave",175,1.12
+"SpectraSim, plane wave",180,1.05
+"SpectraSim, plane wave",185,1.2
+"SpectraSim, plane wave",190,1.36
+"SpectraSim, plane wave",195,1.44
+"SpectraSim, plane wave",200,1.45
+"SpectraSim, plane wave",205,1.41
+"SpectraSim, plane wave",210,1.4
+"SpectraSim, plane wave",215,1.5
+"SpectraSim, plane wave",220,1.83
+"SpectraSim, plane wave",225,2.47
+"SpectraSim, plane wave",230,3.49
+"SpectraSim, plane wave",235,4.95
+"SpectraSim, plane wave",240,7.01
+"SpectraSim, plane wave",245,10.24
+"SpectraSim, plane wave",250,17.25
+"SpectraSim, plane wave",255,21.47
+"SpectraSim, plane wave",260,9.1
+"SpectraSim, plane wave",265,4.63
+"SpectraSim, plane wave",270,2.95
+"SpectraSim, plane wave",275,2.52
+"SpectraSim, plane wave",280,2.51
+"SpectraSim, plane wave",285,2.6
+"SpectraSim, plane wave",290,2.7
+"SpectraSim, plane wave",295,2.77
+"SpectraSim, plane wave",300,2.85
+"SpectraSim, plane wave",305,2.94
+"SpectraSim, plane wave",310,3.09
+"SpectraSim, plane wave",315,3.34
+"SpectraSim, plane wave",320,3.72
+"SpectraSim, plane wave",325,4.27
+"SpectraSim, plane wave",330,5.04
+"SpectraSim, plane wave",335,6.1
+"SpectraSim, plane wave",340,7.64
+"SpectraSim, plane wave",345,10.14
+"SpectraSim, plane wave",350,15.34
+"SpectraSim, plane wave",355,32.36
+"SpectraSim, plane wave",360,11.98
+"SpectraSim, plane wave",365,7.03
+"SpectraSim, plane wave",370,5.22
+"SpectraSim, plane wave",375,4.64
+"SpectraSim, plane wave",380,4.5
+"SpectraSim, plane wave",385,4.5
+"SpectraSim, plane wave",390,4.52
+"SpectraSim, plane wave",395,4.53
+"SpectraSim, plane wave",400,4.54
+"SpectraSim, plane wave",405,4.57
+"SpectraSim, plane wave",410,4.65
+"SpectraSim, plane wave",415,4.82
+"SpectraSim, plane wave",420,5.14
+"SpectraSim, plane wave",425,5.65
+"SpectraSim, plane wave",430,6.38
+"SpectraSim, plane wave",435,7.39
+"SpectraSim, plane wave",440,8.83
+"SpectraSim, plane wave",445,11.08
+"SpectraSim, plane wave",450,15.41
+"SpectraSim, plane wave",455,32.57
+"SpectraSim, plane wave",460,16.19
+"SpectraSim, plane wave",465,10.14
+"SpectraSim, plane wave",470,7.79
+"SpectraSim, plane wave",475,6.81
+"SpectraSim, plane wave",480,6.36
+"SpectraSim, plane wave",485,6.11
+"SpectraSim, plane wave",490,5.94
+"SpectraSim, plane wave",495,5.82
+"SpectraSim, plane wave",500,5.77
+"SpectraSim, plane wave",505,5.81
+"SpectraSim, plane wave",510,5.97
+"SpectraSim, plane wave",515,6.28
+"SpectraSim, plane wave",520,6.75
+"SpectraSim, plane wave",525,7.36
+"SpectraSim, plane wave",530,8.14
+"SpectraSim, plane wave",535,9.13
+"SpectraSim, plane wave",540,10.47
+"SpectraSim, plane wave",545,12.51
+"SpectraSim, plane wave",550,16.29
+"SpectraSim, plane wave",555,27.54
+"SpectraSim, plane wave",560,20.65
+"SpectraSim, plane wave",565,13.08
+"SpectraSim, plane wave",570,9.9
+"SpectraSim, plane wave",575,8.33
+"SpectraSim, plane wave",580,7.49
+"SpectraSim, plane wave",585,7.04
+"SpectraSim, plane wave",590,6.82
+"SpectraSim, plane wave",595,6.78
+"SpectraSim, plane wave",600,6.89
+"SpectraSim, plane wave",605,7.12
+"SpectraSim, plane wave",610,7.46
+"SpectraSim, plane wave",615,7.89
+"SpectraSim, plane wave",620,8.39
+"SpectraSim, plane wave",625,8.98
+"SpectraSim, plane wave",630,9.69
+"SpectraSim, plane wave",635,10.61
+"SpectraSim, plane wave",640,11.89
+"SpectraSim, plane wave",645,13.9
+"SpectraSim, plane wave",650,17.49
+"SpectraSim, plane wave",655,26.72
+"SpectraSim, plane wave",660,24.64
+"SpectraSim, plane wave",665,15.38
+"SpectraSim, plane wave",670,11.29
+"SpectraSim, plane wave",675,9.11
+"SpectraSim, plane wave",680,8.02
+"SpectraSim, plane wave",685,7.59
+"SpectraSim, plane wave",690,7.55
+"SpectraSim, plane wave",695,7.73
+"SpectraSim, plane wave",700,8.01
+"SpectraSim, plane wave",705,8.35
+"SpectraSim, plane wave",710,8.71
+"SpectraSim, plane wave",715,9.1
+"SpectraSim, plane wave",720,9.54
+"SpectraSim, plane wave",725,10.09
+"SpectraSim, plane wave",730,10.81
+"SpectraSim, plane wave",735,11.81
+"SpectraSim, plane wave",740,13.25
+"SpectraSim, plane wave",745,15.43
+"SpectraSim, plane wave",750,19.08
+"SpectraSim, plane wave",755,27.75
+"SpectraSim, plane wave",760,27.07
+"SpectraSim, plane wave",765,16.74
+"SpectraSim, plane wave",770,11.92
+"SpectraSim, plane wave",775,9.32
+"SpectraSim, plane wave",780,8.22
+"SpectraSim, plane wave",785,7.99
+"SpectraSim, plane wave",790,8.16
+"SpectraSim, plane wave",795,8.45
+"SpectraSim, plane wave",800,8.77
+"SpectraSim, plane wave",805,9.07
+"SpectraSim, plane wave",810,9.39
+"SpectraSim, plane wave",815,9.78
+"SpectraSim, plane wave",820,10.28
+"SpectraSim, plane wave",825,10.97
+"SpectraSim, plane wave",830,11.91
+"SpectraSim, plane wave",835,13.18
+"SpectraSim, plane wave",840,14.88
+"SpectraSim, plane wave",845,17.28
+"SpectraSim, plane wave",850,21.18
+"SpectraSim, plane wave",855,30.94
+"SpectraSim, plane wave",860,26.67
+"SpectraSim, plane wave",865,16.87
+"SpectraSim, plane wave",870,11.83
+"SpectraSim, plane wave",875,9.18
+"SpectraSim, plane wave",880,8.25
+"SpectraSim, plane wave",885,8.21
+"SpectraSim, plane wave",890,8.45
+"SpectraSim, plane wave",895,8.75
+"SpectraSim, plane wave",900,9.04
+"SpectraSim, plane wave",905,9.37
+"SpectraSim, plane wave",910,9.79
+"SpectraSim, plane wave",915,10.36
+"SpectraSim, plane wave",920,11.14
+"SpectraSim, plane wave",925,12.16
+"SpectraSim, plane wave",930,13.44
+"SpectraSim, plane wave",935,15.01
+"SpectraSim, plane wave",940,17
+"SpectraSim, plane wave",945,19.79
+"SpectraSim, plane wave",950,24.69
+"SpectraSim, plane wave",955,48.06
+"SpectraSim, plane wave",960,23.3
+"SpectraSim, plane wave",965,15.65
+"SpectraSim, plane wave",970,11.2
+"SpectraSim, plane wave",975,8.91
+"SpectraSim, plane wave",980,8.18
+"SpectraSim, plane wave",985,8.17
+"SpectraSim, plane wave",990,8.41
+"SpectraSim, plane wave",995,8.74
+"SpectraSim, plane wave",1000,9.16
+"SpectraSim, plane wave",1005,9.73
+"SpectraSim, plane wave",1010,10.5
+"SpectraSim, plane wave",1015,11.5
+"SpectraSim, plane wave",1020,12.72
+"SpectraSim, plane wave",1025,14.15
+"SpectraSim, plane wave",1030,15.84
+"SpectraSim, plane wave",1035,17.89
+"SpectraSim, plane wave",1040,20.67
+"SpectraSim, plane wave",1045,25.25
+"SpectraSim, plane wave",1050,39.81
+"SpectraSim, plane wave",1055,26.61
+"SpectraSim, plane wave",1060,18.4
+"SpectraSim, plane wave",1065,13.52
+"SpectraSim, plane wave",1070,10.37
+"SpectraSim, plane wave",1075,8.68
+"SpectraSim, plane wave",1080,8.05
+"SpectraSim, plane wave",1085,8.02
+"SpectraSim, plane wave",1090,8.32
+"SpectraSim, plane wave",1095,8.89
+"SpectraSim, plane wave",1100,9.76
+"SpectraSim, plane wave",1105,10.93
+"SpectraSim, plane wave",1110,12.39
+"SpectraSim, plane wave",1115,14.13
+"SpectraSim, plane wave",1120,16.14
+"SpectraSim, plane wave",1125,18.56
+"SpectraSim, plane wave",1130,21.72
+"SpectraSim, plane wave",1135,26.68
+"SpectraSim, plane wave",1140,40.34
+"SpectraSim, plane wave",1145,29.46
+"SpectraSim, plane wave",1150,21.71
+"SpectraSim, plane wave",1155,17.14
+"SpectraSim, plane wave",1160,13.83
+"SpectraSim, plane wave",1165,11.38
+"SpectraSim, plane wave",1170,9.66
+"SpectraSim, plane wave",1175,8.57
+"SpectraSim, plane wave",1180,8.02
+"SpectraSim, plane wave",1185,8.02
+"SpectraSim, plane wave",1190,8.68
+"SpectraSim, plane wave",1195,10.12
+"SpectraSim, plane wave",1200,12.3
+"SpectraSim, plane wave",1205,15.14
+"SpectraSim, plane wave",1210,18.73
+"SpectraSim, plane wave",1215,23.66
+"SpectraSim, plane wave",1220,32.99
+"SpectraSim, plane wave",1225,34.73
+"SpectraSim, plane wave",1230,25.03
+"SpectraSim, plane wave",1235,20.5
+"SpectraSim, plane wave",1240,17.44
+"SpectraSim, plane wave",1245,15.11
+"SpectraSim, plane wave",1250,13.28
+"SpectraSim, plane wave",1255,11.86
+"SpectraSim, plane wave",1260,10.76
+"SpectraSim, plane wave",1265,9.89
+"SpectraSim, plane wave",1270,9.15
+"SpectraSim, plane wave",1275,8.5
+"SpectraSim, plane wave",1280,8.07
+"SpectraSim, plane wave",1285,8.61
+"SpectraSim, plane wave",1290,12.22
+"SpectraSim, plane wave",1295,17.78
+"SpectraSim, plane wave",1300,27.25
+"SpectraSim, plane wave",1305,33.69
+"SpectraSim, plane wave",1310,22.9
+"SpectraSim, plane wave",1315,18.78
+"SpectraSim, plane wave",1320,16.31
+"SpectraSim, plane wave",1325,14.63
+"SpectraSim, plane wave",1330,13.45
+"SpectraSim, plane wave",1335,12.61
+"SpectraSim, plane wave",1340,12
+"SpectraSim, plane wave",1345,11.55
+"SpectraSim, plane wave",1350,11.17
+"SpectraSim, plane wave",1355,10.83
+"SpectraSim, plane wave",1360,10.5
+"SpectraSim, plane wave",1365,10.18
+"SpectraSim, plane wave",1370,9.91
+"SpectraSim, plane wave",1375,9.82
+"SpectraSim, plane wave",1380,10.39
+"SpectraSim, plane wave",1385,13.18
+"SpectraSim, plane wave",1390,24.75
+"SpectraSim, plane wave",1395,20.55
+"SpectraSim, plane wave",1400,14.5
+"SpectraSim, plane wave",1405,12.28
+"SpectraSim, plane wave",1410,11.17
+"SpectraSim, plane wave",1415,10.54
+"SpectraSim, plane wave",1420,10.15
+"SpectraSim, plane wave",1425,9.91
+"SpectraSim, plane wave",1430,9.74
+"SpectraSim, plane wave",1435,9.62
+"SpectraSim, plane wave",1440,9.51
+"SpectraSim, plane wave",1445,9.42
+"SpectraSim, plane wave",1450,9.33
+"SpectraSim, plane wave",1455,9.24
+"SpectraSim, plane wave",1460,9.18
+"SpectraSim, plane wave",1465,9.15
+"SpectraSim, plane wave",1470,9.23
+"SpectraSim, plane wave",1475,9.58
+"SpectraSim, plane wave",1480,11.06
+"SpectraSim, plane wave",1485,22.47
+"SpectraSim, plane wave",1490,12.86
+"SpectraSim, plane wave",1495,9.68
+"SpectraSim, plane wave",1500,8.96
+"SpectraSim, plane wave",1505,8.7
+"SpectraSim, plane wave",1510,8.59
+"SpectraSim, plane wave",1515,8.54
+"SpectraSim, plane wave",1520,8.52
+"SpectraSim, plane wave",1525,8.5
+"SpectraSim, plane wave",1530,8.49
+"SpectraSim, plane wave",1535,8.48
+"SpectraSim, plane wave",1540,8.47
+"SpectraSim, plane wave",1545,8.46
+"SpectraSim, plane wave",1550,8.45
+"SpectraSim, plane wave",1555,8.45
+"SpectraSim, plane wave",1560,8.46
+"SpectraSim, plane wave",1565,8.53
+"SpectraSim, plane wave",1570,8.71
+"SpectraSim, plane wave",1575,9.27
+"SpectraSim, plane wave",1580,12.45
+"SpectraSim, plane wave",1585,13.71
+"SpectraSim, plane wave",1590,8.56
+"SpectraSim, plane wave",1595,8.06
+"SpectraSim, plane wave",1600,7.95
+"SpectraSim, plane wave",1605,7.92
+"SpectraSim, plane wave",1610,7.92
+"SpectraSim, plane wave",1615,7.92
+"SpectraSim, plane wave",1620,7.92
+"SpectraSim, plane wave",1625,7.93
+"SpectraSim, plane wave",1630,7.94
+"SpectraSim, plane wave",1635,7.94
+"SpectraSim, plane wave",1640,7.94
+"SpectraSim, plane wave",1645,7.94
+"SpectraSim, plane wave",1650,7.94
+"SpectraSim, plane wave",1655,7.95
+"SpectraSim, plane wave",1660,7.98
+"SpectraSim, plane wave",1665,8.05
+"SpectraSim, plane wave",1670,8.27
+"SpectraSim, plane wave",1675,9.09
+"SpectraSim, plane wave",1680,18.74
+"SpectraSim, plane wave",1685,9.28
+"SpectraSim, plane wave",1690,7.86
+"SpectraSim, plane wave",1695,7.64
+"SpectraSim, plane wave",1700,7.58
+"SpectraSim, plane wave",1705,7.56
+"SpectraSim, plane wave",1710,7.55
+"SpectraSim, plane wave",1715,7.55
+"SpectraSim, plane wave",1720,7.55
+"SpectraSim, plane wave",1725,7.55
+"SpectraSim, plane wave",1730,7.54
+"SpectraSim, plane wave",1735,7.54
+"SpectraSim, plane wave",1740,7.54
+"SpectraSim, plane wave",1745,7.54
+"SpectraSim, plane wave",1750,7.54
+"SpectraSim, plane wave",1755,7.54
+"SpectraSim, plane wave",1760,7.57
+"SpectraSim, plane wave",1765,7.65
+"SpectraSim, plane wave",1770,7.93
+"SpectraSim, plane wave",1775,9.39
+"SpectraSim, plane wave",1780,19.28
+"SpectraSim, plane wave",1785,8.29
+"SpectraSim, plane wave",1790,7.55
+"SpectraSim, plane wave",1795,7.37
+"SpectraSim, plane wave",1800,7.3
+"SpectraSim, plane wave",1805,7.26
+"SpectraSim, plane wave",1810,7.24
+"SpectraSim, plane wave",1815,7.22
+"SpectraSim, plane wave",1820,7.21
+"SpectraSim, plane wave",1825,7.2
+"SpectraSim, plane wave",1830,7.19
+"SpectraSim, plane wave",1835,7.19
+"SpectraSim, plane wave",1840,7.18
+"SpectraSim, plane wave",1845,7.18
+"SpectraSim, plane wave",1850,7.18
+"SpectraSim, plane wave",1855,7.19
+"SpectraSim, plane wave",1860,7.22
+"SpectraSim, plane wave",1865,7.32
+"SpectraSim, plane wave",1870,7.73
+"SpectraSim, plane wave",1875,11.2
+"SpectraSim, plane wave",1880,11.26
+"SpectraSim, plane wave",1885,7.74
+"SpectraSim, plane wave",1890,7.24
+"SpectraSim, plane wave",1895,7.07
+"SpectraSim, plane wave",1900,6.99
+"SpectraSim, plane wave",1905,6.94
+"SpectraSim, plane wave",1910,6.91
+"SpectraSim, plane wave",1915,6.89
+"SpectraSim, plane wave",1920,6.88
+"SpectraSim, plane wave",1925,6.87
+"SpectraSim, plane wave",1930,6.87
+"SpectraSim, plane wave",1935,6.87
+"SpectraSim, plane wave",1940,6.86
+"SpectraSim, plane wave",1945,6.86
+"SpectraSim, plane wave",1950,6.86
+"SpectraSim, plane wave",1955,6.87
+"SpectraSim, plane wave",1960,6.91
+"SpectraSim, plane wave",1965,7.08
+"SpectraSim, plane wave",1970,7.94
+"SpectraSim, plane wave",1975,21.88
+"SpectraSim, plane wave",1980,8.62
+"SpectraSim, plane wave",1985,7.11
+"SpectraSim, plane wave",1990,6.78
+"SpectraSim, plane wave",1995,6.66
+"SpectraSim, plane wave",2000,6.6
+"SpectraSim, equal modal energy density (modes in phase)",10,0.14
+"SpectraSim, equal modal energy density (modes in phase)",15,0.31
+"SpectraSim, equal modal energy density (modes in phase)",20,0.52
+"SpectraSim, equal modal energy density (modes in phase)",25,0.81
+"SpectraSim, equal modal energy density (modes in phase)",30,1.3
+"SpectraSim, equal modal energy density (modes in phase)",35,2.26
+"SpectraSim, equal modal energy density (modes in phase)",40,4.39
+"SpectraSim, equal modal energy density (modes in phase)",45,9.28
+"SpectraSim, equal modal energy density (modes in phase)",50,28.35
+"SpectraSim, equal modal energy density (modes in phase)",55,12.19
+"SpectraSim, equal modal energy density (modes in phase)",60,6.37
+"SpectraSim, equal modal energy density (modes in phase)",65,3.49
+"SpectraSim, equal modal energy density (modes in phase)",70,1.78
+"SpectraSim, equal modal energy density (modes in phase)",75,0.79
+"SpectraSim, equal modal energy density (modes in phase)",80,0.31
+"SpectraSim, equal modal energy density (modes in phase)",85,0.2
+"SpectraSim, equal modal energy density (modes in phase)",90,0.29
+"SpectraSim, equal modal energy density (modes in phase)",95,0.46
+"SpectraSim, equal modal energy density (modes in phase)",100,0.61
+"SpectraSim, equal modal energy density (modes in phase)",105,0.69
+"SpectraSim, equal modal energy density (modes in phase)",110,0.68
+"SpectraSim, equal modal energy density (modes in phase)",115,0.62
+"SpectraSim, equal modal energy density (modes in phase)",120,0.58
+"SpectraSim, equal modal energy density (modes in phase)",125,0.76
+"SpectraSim, equal modal energy density (modes in phase)",130,1.42
+"SpectraSim, equal modal energy density (modes in phase)",135,2.9
+"SpectraSim, equal modal energy density (modes in phase)",140,5.52
+"SpectraSim, equal modal energy density (modes in phase)",145,10
+"SpectraSim, equal modal energy density (modes in phase)",150,20.79
+"SpectraSim, equal modal energy density (modes in phase)",155,16.56
+"SpectraSim, equal modal energy density (modes in phase)",160,7.9
+"SpectraSim, equal modal energy density (modes in phase)",165,3.84
+"SpectraSim, equal modal energy density (modes in phase)",170,1.83
+"SpectraSim, equal modal energy density (modes in phase)",175,1.12
+"SpectraSim, equal modal energy density (modes in phase)",180,1.05
+"SpectraSim, equal modal energy density (modes in phase)",185,1.2
+"SpectraSim, equal modal energy density (modes in phase)",190,1.36
+"SpectraSim, equal modal energy density (modes in phase)",195,1.44
+"SpectraSim, equal modal energy density (modes in phase)",200,1.45
+"SpectraSim, equal modal energy density (modes in phase)",205,1.41
+"SpectraSim, equal modal energy density (modes in phase)",210,1.4
+"SpectraSim, equal modal energy density (modes in phase)",215,1.74
+"SpectraSim, equal modal energy density (modes in phase)",220,2.04
+"SpectraSim, equal modal energy density (modes in phase)",225,2.46
+"SpectraSim, equal modal energy density (modes in phase)",230,3.15
+"SpectraSim, equal modal energy density (modes in phase)",235,4.03
+"SpectraSim, equal modal energy density (modes in phase)",240,5.3
+"SpectraSim, equal modal energy density (modes in phase)",245,8.24
+"SpectraSim, equal modal energy density (modes in phase)",250,16.7
+"SpectraSim, equal modal energy density (modes in phase)",255,19.79
+"SpectraSim, equal modal energy density (modes in phase)",260,9.44
+"SpectraSim, equal modal energy density (modes in phase)",265,5.43
+"SpectraSim, equal modal energy density (modes in phase)",270,3.78
+"SpectraSim, equal modal energy density (modes in phase)",275,3.2
+"SpectraSim, equal modal energy density (modes in phase)",280,2.99
+"SpectraSim, equal modal energy density (modes in phase)",285,2.93
+"SpectraSim, equal modal energy density (modes in phase)",290,2.92
+"SpectraSim, equal modal energy density (modes in phase)",295,2.94
+"SpectraSim, equal modal energy density (modes in phase)",300,2.99
+"SpectraSim, equal modal energy density (modes in phase)",305,3.05
+"SpectraSim, equal modal energy density (modes in phase)",310,3.15
+"SpectraSim, equal modal energy density (modes in phase)",315,3.29
+"SpectraSim, equal modal energy density (modes in phase)",320,3.49
+"SpectraSim, equal modal energy density (modes in phase)",325,3.81
+"SpectraSim, equal modal energy density (modes in phase)",330,4.31
+"SpectraSim, equal modal energy density (modes in phase)",335,5.16
+"SpectraSim, equal modal energy density (modes in phase)",340,6.69
+"SpectraSim, equal modal energy density (modes in phase)",345,9.56
+"SpectraSim, equal modal energy density (modes in phase)",350,15.8
+"SpectraSim, equal modal energy density (modes in phase)",355,26.25
+"SpectraSim, equal modal energy density (modes in phase)",360,11.92
+"SpectraSim, equal modal energy density (modes in phase)",365,7.46
+"SpectraSim, equal modal energy density (modes in phase)",370,5.65
+"SpectraSim, equal modal energy density (modes in phase)",375,4.95
+"SpectraSim, equal modal energy density (modes in phase)",380,4.69
+"SpectraSim, equal modal energy density (modes in phase)",385,4.61
+"SpectraSim, equal modal energy density (modes in phase)",390,4.59
+"SpectraSim, equal modal energy density (modes in phase)",395,4.59
+"SpectraSim, equal modal energy density (modes in phase)",400,4.58
+"SpectraSim, equal modal energy density (modes in phase)",405,4.57
+"SpectraSim, equal modal energy density (modes in phase)",410,4.59
+"SpectraSim, equal modal energy density (modes in phase)",415,4.67
+"SpectraSim, equal modal energy density (modes in phase)",420,4.86
+"SpectraSim, equal modal energy density (modes in phase)",425,5.22
+"SpectraSim, equal modal energy density (modes in phase)",430,5.95
+"SpectraSim, equal modal energy density (modes in phase)",435,6.99
+"SpectraSim, equal modal energy density (modes in phase)",440,8.12
+"SpectraSim, equal modal energy density (modes in phase)",445,11.06
+"SpectraSim, equal modal energy density (modes in phase)",450,16.73
+"SpectraSim, equal modal energy density (modes in phase)",455,25.32
+"SpectraSim, equal modal energy density (modes in phase)",460,15.07
+"SpectraSim, equal modal energy density (modes in phase)",465,10.33
+"SpectraSim, equal modal energy density (modes in phase)",470,8.19
+"SpectraSim, equal modal energy density (modes in phase)",475,7.13
+"SpectraSim, equal modal energy density (modes in phase)",480,6.52
+"SpectraSim, equal modal energy density (modes in phase)",485,6.11
+"SpectraSim, equal modal energy density (modes in phase)",490,5.85
+"SpectraSim, equal modal energy density (modes in phase)",495,5.73
+"SpectraSim, equal modal energy density (modes in phase)",500,5.7
+"SpectraSim, equal modal energy density (modes in phase)",505,5.76
+"SpectraSim, equal modal energy density (modes in phase)",510,5.87
+"SpectraSim, equal modal energy density (modes in phase)",515,6.06
+"SpectraSim, equal modal energy density (modes in phase)",520,6.31
+"SpectraSim, equal modal energy density (modes in phase)",525,6.63
+"SpectraSim, equal modal energy density (modes in phase)",530,7.01
+"SpectraSim, equal modal energy density (modes in phase)",535,7.6
+"SpectraSim, equal modal energy density (modes in phase)",540,9.5
+"SpectraSim, equal modal energy density (modes in phase)",545,13.46
+"SpectraSim, equal modal energy density (modes in phase)",550,17.97
+"SpectraSim, equal modal energy density (modes in phase)",555,19.87
+"SpectraSim, equal modal energy density (modes in phase)",560,15.22
+"SpectraSim, equal modal energy density (modes in phase)",565,11.42
+"SpectraSim, equal modal energy density (modes in phase)",570,9.19
+"SpectraSim, equal modal energy density (modes in phase)",575,7.89
+"SpectraSim, equal modal energy density (modes in phase)",580,7.12
+"SpectraSim, equal modal energy density (modes in phase)",585,6.68
+"SpectraSim, equal modal energy density (modes in phase)",590,6.47
+"SpectraSim, equal modal energy density (modes in phase)",595,6.41
+"SpectraSim, equal modal energy density (modes in phase)",600,6.47
+"SpectraSim, equal modal energy density (modes in phase)",605,6.6
+"SpectraSim, equal modal energy density (modes in phase)",610,6.78
+"SpectraSim, equal modal energy density (modes in phase)",615,7
+"SpectraSim, equal modal energy density (modes in phase)",620,7.23
+"SpectraSim, equal modal energy density (modes in phase)",625,7.54
+"SpectraSim, equal modal energy density (modes in phase)",630,8.15
+"SpectraSim, equal modal energy density (modes in phase)",635,9.75
+"SpectraSim, equal modal energy density (modes in phase)",640,12.63
+"SpectraSim, equal modal energy density (modes in phase)",645,15.74
+"SpectraSim, equal modal energy density (modes in phase)",650,17.23
+"SpectraSim, equal modal energy density (modes in phase)",655,15.85
+"SpectraSim, equal modal energy density (modes in phase)",660,13.09
+"SpectraSim, equal modal energy density (modes in phase)",665,10.63
+"SpectraSim, equal modal energy density (modes in phase)",670,8.86
+"SpectraSim, equal modal energy density (modes in phase)",675,7.73
+"SpectraSim, equal modal energy density (modes in phase)",680,7.11
+"SpectraSim, equal modal energy density (modes in phase)",685,6.88
+"SpectraSim, equal modal energy density (modes in phase)",690,6.89
+"SpectraSim, equal modal energy density (modes in phase)",695,7.04
+"SpectraSim, equal modal energy density (modes in phase)",700,7.24
+"SpectraSim, equal modal energy density (modes in phase)",705,7.45
+"SpectraSim, equal modal energy density (modes in phase)",710,7.63
+"SpectraSim, equal modal energy density (modes in phase)",715,7.82
+"SpectraSim, equal modal energy density (modes in phase)",720,8.12
+"SpectraSim, equal modal energy density (modes in phase)",725,8.81
+"SpectraSim, equal modal energy density (modes in phase)",730,10.09
+"SpectraSim, equal modal energy density (modes in phase)",735,11.39
+"SpectraSim, equal modal energy density (modes in phase)",740,12.11
+"SpectraSim, equal modal energy density (modes in phase)",745,12.29
+"SpectraSim, equal modal energy density (modes in phase)",750,12
+"SpectraSim, equal modal energy density (modes in phase)",755,11.34
+"SpectraSim, equal modal energy density (modes in phase)",760,10.37
+"SpectraSim, equal modal energy density (modes in phase)",765,9.22
+"SpectraSim, equal modal energy density (modes in phase)",770,8.1
+"SpectraSim, equal modal energy density (modes in phase)",775,7.29
+"SpectraSim, equal modal energy density (modes in phase)",780,6.94
+"SpectraSim, equal modal energy density (modes in phase)",785,6.97
+"SpectraSim, equal modal energy density (modes in phase)",790,7.17
+"SpectraSim, equal modal energy density (modes in phase)",795,7.4
+"SpectraSim, equal modal energy density (modes in phase)",800,7.59
+"SpectraSim, equal modal energy density (modes in phase)",805,7.76
+"SpectraSim, equal modal energy density (modes in phase)",810,7.98
+"SpectraSim, equal modal energy density (modes in phase)",815,8.52
+"SpectraSim, equal modal energy density (modes in phase)",820,9.49
+"SpectraSim, equal modal energy density (modes in phase)",825,10.42
+"SpectraSim, equal modal energy density (modes in phase)",830,10.97
+"SpectraSim, equal modal energy density (modes in phase)",835,11.23
+"SpectraSim, equal modal energy density (modes in phase)",840,11.26
+"SpectraSim, equal modal energy density (modes in phase)",845,11.07
+"SpectraSim, equal modal energy density (modes in phase)",850,10.69
+"SpectraSim, equal modal energy density (modes in phase)",855,10.21
+"SpectraSim, equal modal energy density (modes in phase)",860,9.82
+"SpectraSim, equal modal energy density (modes in phase)",865,8.92
+"SpectraSim, equal modal energy density (modes in phase)",870,8.11
+"SpectraSim, equal modal energy density (modes in phase)",875,7.52
+"SpectraSim, equal modal energy density (modes in phase)",880,7.33
+"SpectraSim, equal modal energy density (modes in phase)",885,7.4
+"SpectraSim, equal modal energy density (modes in phase)",890,7.56
+"SpectraSim, equal modal energy density (modes in phase)",895,7.74
+"SpectraSim, equal modal energy density (modes in phase)",900,8.04
+"SpectraSim, equal modal energy density (modes in phase)",905,8.64
+"SpectraSim, equal modal energy density (modes in phase)",910,9.59
+"SpectraSim, equal modal energy density (modes in phase)",915,10.38
+"SpectraSim, equal modal energy density (modes in phase)",920,10.75
+"SpectraSim, equal modal energy density (modes in phase)",925,10.87
+"SpectraSim, equal modal energy density (modes in phase)",930,10.86
+"SpectraSim, equal modal energy density (modes in phase)",935,10.82
+"SpectraSim, equal modal energy density (modes in phase)",940,10.82
+"SpectraSim, equal modal energy density (modes in phase)",945,10.89
+"SpectraSim, equal modal energy density (modes in phase)",950,10.99
+"SpectraSim, equal modal energy density (modes in phase)",955,10.99
+"SpectraSim, equal modal energy density (modes in phase)",960,10.71
+"SpectraSim, equal modal energy density (modes in phase)",965,10.06
+"SpectraSim, equal modal energy density (modes in phase)",970,9.24
+"SpectraSim, equal modal energy density (modes in phase)",975,8.67
+"SpectraSim, equal modal energy density (modes in phase)",980,8.51
+"SpectraSim, equal modal energy density (modes in phase)",985,8.6
+"SpectraSim, equal modal energy density (modes in phase)",990,8.77
+"SpectraSim, equal modal energy density (modes in phase)",995,9.09
+"SpectraSim, equal modal energy density (modes in phase)",1000,9.65
+"SpectraSim, equal modal energy density (modes in phase)",1005,10.28
+"SpectraSim, equal modal energy density (modes in phase)",1010,10.83
+"SpectraSim, equal modal energy density (modes in phase)",1015,11.3
+"SpectraSim, equal modal energy density (modes in phase)",1020,11.68
+"SpectraSim, equal modal energy density (modes in phase)",1025,12
+"SpectraSim, equal modal energy density (modes in phase)",1030,12.26
+"SpectraSim, equal modal energy density (modes in phase)",1035,12.49
+"SpectraSim, equal modal energy density (modes in phase)",1040,12.72
+"SpectraSim, equal modal energy density (modes in phase)",1045,11.6
+"SpectraSim, equal modal energy density (modes in phase)",1050,12.39
+"SpectraSim, equal modal energy density (modes in phase)",1055,12.3
+"SpectraSim, equal modal energy density (modes in phase)",1060,11.92
+"SpectraSim, equal modal energy density (modes in phase)",1065,11.24
+"SpectraSim, equal modal energy density (modes in phase)",1070,10.44
+"SpectraSim, equal modal energy density (modes in phase)",1075,9.85
+"SpectraSim, equal modal energy density (modes in phase)",1080,9.33
+"SpectraSim, equal modal energy density (modes in phase)",1085,9.26
+"SpectraSim, equal modal energy density (modes in phase)",1090,9.59
+"SpectraSim, equal modal energy density (modes in phase)",1095,10.24
+"SpectraSim, equal modal energy density (modes in phase)",1100,11.05
+"SpectraSim, equal modal energy density (modes in phase)",1105,11.86
+"SpectraSim, equal modal energy density (modes in phase)",1110,12.49
+"SpectraSim, equal modal energy density (modes in phase)",1115,12.87
+"SpectraSim, equal modal energy density (modes in phase)",1120,13.08
+"SpectraSim, equal modal energy density (modes in phase)",1125,13.18
+"SpectraSim, equal modal energy density (modes in phase)",1130,13.21
+"SpectraSim, equal modal energy density (modes in phase)",1135,13.21
+"SpectraSim, equal modal energy density (modes in phase)",1140,13.18
+"SpectraSim, equal modal energy density (modes in phase)",1145,13.1
+"SpectraSim, equal modal energy density (modes in phase)",1150,12.95
+"SpectraSim, equal modal energy density (modes in phase)",1155,12.71
+"SpectraSim, equal modal energy density (modes in phase)",1160,12.35
+"SpectraSim, equal modal energy density (modes in phase)",1165,11.9
+"SpectraSim, equal modal energy density (modes in phase)",1170,11.45
+"SpectraSim, equal modal energy density (modes in phase)",1175,11.11
+"SpectraSim, equal modal energy density (modes in phase)",1180,10.94
+"SpectraSim, equal modal energy density (modes in phase)",1185,11.01
+"SpectraSim, equal modal energy density (modes in phase)",1190,11.45
+"SpectraSim, equal modal energy density (modes in phase)",1195,12.06
+"SpectraSim, equal modal energy density (modes in phase)",1200,12.64
+"SpectraSim, equal modal energy density (modes in phase)",1205,13.07
+"SpectraSim, equal modal energy density (modes in phase)",1210,13.31
+"SpectraSim, equal modal energy density (modes in phase)",1215,13.4
+"SpectraSim, equal modal energy density (modes in phase)",1220,13.38
+"SpectraSim, equal modal energy density (modes in phase)",1225,13.29
+"SpectraSim, equal modal energy density (modes in phase)",1230,13.13
+"SpectraSim, equal modal energy density (modes in phase)",1235,12.92
+"SpectraSim, equal modal energy density (modes in phase)",1240,12.67
+"SpectraSim, equal modal energy density (modes in phase)",1245,12.37
+"SpectraSim, equal modal energy density (modes in phase)",1250,12.04
+"SpectraSim, equal modal energy density (modes in phase)",1255,11.71
+"SpectraSim, equal modal energy density (modes in phase)",1260,11.43
+"SpectraSim, equal modal energy density (modes in phase)",1265,11.11
+"SpectraSim, equal modal energy density (modes in phase)",1270,10.82
+"SpectraSim, equal modal energy density (modes in phase)",1275,10.56
+"SpectraSim, equal modal energy density (modes in phase)",1280,10.37
+"SpectraSim, equal modal energy density (modes in phase)",1285,10.72
+"SpectraSim, equal modal energy density (modes in phase)",1290,12.2
+"SpectraSim, equal modal energy density (modes in phase)",1295,12.77
+"SpectraSim, equal modal energy density (modes in phase)",1300,12.55
+"SpectraSim, equal modal energy density (modes in phase)",1305,12.33
+"SpectraSim, equal modal energy density (modes in phase)",1310,12.14
+"SpectraSim, equal modal energy density (modes in phase)",1315,12.01
+"SpectraSim, equal modal energy density (modes in phase)",1320,11.63
+"SpectraSim, equal modal energy density (modes in phase)",1325,11.24
+"SpectraSim, equal modal energy density (modes in phase)",1330,10.91
+"SpectraSim, equal modal energy density (modes in phase)",1335,10.63
+"SpectraSim, equal modal energy density (modes in phase)",1340,10.52
+"SpectraSim, equal modal energy density (modes in phase)",1345,10.88
+"SpectraSim, equal modal energy density (modes in phase)",1350,9.96
+"SpectraSim, equal modal energy density (modes in phase)",1355,9.77
+"SpectraSim, equal modal energy density (modes in phase)",1360,9.61
+"SpectraSim, equal modal energy density (modes in phase)",1365,9.73
+"SpectraSim, equal modal energy density (modes in phase)",1370,9.31
+"SpectraSim, equal modal energy density (modes in phase)",1375,9.22
+"SpectraSim, equal modal energy density (modes in phase)",1380,9.5
+"SpectraSim, equal modal energy density (modes in phase)",1385,11.28
+"SpectraSim, equal modal energy density (modes in phase)",1390,12.41
+"SpectraSim, equal modal energy density (modes in phase)",1395,12.29
+"SpectraSim, equal modal energy density (modes in phase)",1400,10.62
+"SpectraSim, equal modal energy density (modes in phase)",1405,10.08
+"SpectraSim, equal modal energy density (modes in phase)",1410,9.83
+"SpectraSim, equal modal energy density (modes in phase)",1415,9.69
+"SpectraSim, equal modal energy density (modes in phase)",1420,9.6
+"SpectraSim, equal modal energy density (modes in phase)",1425,9.45
+"SpectraSim, equal modal energy density (modes in phase)",1430,9.41
+"SpectraSim, equal modal energy density (modes in phase)",1435,10.98
+"SpectraSim, equal modal energy density (modes in phase)",1440,9.24
+"SpectraSim, equal modal energy density (modes in phase)",1445,9.32
+"SpectraSim, equal modal energy density (modes in phase)",1450,9.47
+"SpectraSim, equal modal energy density (modes in phase)",1455,9.64
+"SpectraSim, equal modal energy density (modes in phase)",1460,9.78
+"SpectraSim, equal modal energy density (modes in phase)",1465,9.81
+"SpectraSim, equal modal energy density (modes in phase)",1470,9.82
+"SpectraSim, equal modal energy density (modes in phase)",1475,10.49
+"SpectraSim, equal modal energy density (modes in phase)",1480,10.32
+"SpectraSim, equal modal energy density (modes in phase)",1485,12.49
+"SpectraSim, equal modal energy density (modes in phase)",1490,11
+"SpectraSim, equal modal energy density (modes in phase)",1495,10.52
+"SpectraSim, equal modal energy density (modes in phase)",1500,10.57
+"SpectraSim, equal modal energy density (modes in phase)",1505,10.53
+"SpectraSim, equal modal energy density (modes in phase)",1510,10.56
+"SpectraSim, equal modal energy density (modes in phase)",1515,10.67
+"SpectraSim, equal modal energy density (modes in phase)",1520,10.9
+"SpectraSim, equal modal energy density (modes in phase)",1525,12.58
+"SpectraSim, equal modal energy density (modes in phase)",1530,10.57
+"SpectraSim, equal modal energy density (modes in phase)",1535,10.42
+"SpectraSim, equal modal energy density (modes in phase)",1540,10.41
+"SpectraSim, equal modal energy density (modes in phase)",1545,10.38
+"SpectraSim, equal modal energy density (modes in phase)",1550,10.27
+"SpectraSim, equal modal energy density (modes in phase)",1555,10.15
+"SpectraSim, equal modal energy density (modes in phase)",1560,10.09
+"SpectraSim, equal modal energy density (modes in phase)",1565,10.13
+"SpectraSim, equal modal energy density (modes in phase)",1570,10.38
+"SpectraSim, equal modal energy density (modes in phase)",1575,11.26
+"SpectraSim, equal modal energy density (modes in phase)",1580,15.01
+"SpectraSim, equal modal energy density (modes in phase)",1585,11.35
+"SpectraSim, equal modal energy density (modes in phase)",1590,10.21
+"SpectraSim, equal modal energy density (modes in phase)",1595,9.88
+"SpectraSim, equal modal energy density (modes in phase)",1600,9.55
+"SpectraSim, equal modal energy density (modes in phase)",1605,9.22
+"SpectraSim, equal modal energy density (modes in phase)",1610,9
+"SpectraSim, equal modal energy density (modes in phase)",1615,8.88
+"SpectraSim, equal modal energy density (modes in phase)",1620,8.85
+"SpectraSim, equal modal energy density (modes in phase)",1625,8.87
+"SpectraSim, equal modal energy density (modes in phase)",1630,8.93
+"SpectraSim, equal modal energy density (modes in phase)",1635,9.47
+"SpectraSim, equal modal energy density (modes in phase)",1640,9.61
+"SpectraSim, equal modal energy density (modes in phase)",1645,9.51
+"SpectraSim, equal modal energy density (modes in phase)",1650,9.64
+"SpectraSim, equal modal energy density (modes in phase)",1655,9.54
+"SpectraSim, equal modal energy density (modes in phase)",1660,9.35
+"SpectraSim, equal modal energy density (modes in phase)",1665,9.24
+"SpectraSim, equal modal energy density (modes in phase)",1670,9.27
+"SpectraSim, equal modal energy density (modes in phase)",1675,9.78
+"SpectraSim, equal modal energy density (modes in phase)",1680,11.26
+"SpectraSim, equal modal energy density (modes in phase)",1685,8.75
+"SpectraSim, equal modal energy density (modes in phase)",1690,8.37
+"SpectraSim, equal modal energy density (modes in phase)",1695,8.58
+"SpectraSim, equal modal energy density (modes in phase)",1700,9.78
+"SpectraSim, equal modal energy density (modes in phase)",1705,9.37
+"SpectraSim, equal modal energy density (modes in phase)",1710,9.59
+"SpectraSim, equal modal energy density (modes in phase)",1715,9.48
+"SpectraSim, equal modal energy density (modes in phase)",1720,9.45
+"SpectraSim, equal modal energy density (modes in phase)",1725,9.3
+"SpectraSim, equal modal energy density (modes in phase)",1730,9.15
+"SpectraSim, equal modal energy density (modes in phase)",1735,8.97
+"SpectraSim, equal modal energy density (modes in phase)",1740,8.82
+"SpectraSim, equal modal energy density (modes in phase)",1745,8.75
+"SpectraSim, equal modal energy density (modes in phase)",1750,8.74
+"SpectraSim, equal modal energy density (modes in phase)",1755,8.84
+"SpectraSim, equal modal energy density (modes in phase)",1760,9.33
+"SpectraSim, equal modal energy density (modes in phase)",1765,10.04
+"SpectraSim, equal modal energy density (modes in phase)",1770,9.34
+"SpectraSim, equal modal energy density (modes in phase)",1775,10.07
+"SpectraSim, equal modal energy density (modes in phase)",1780,10.76
+"SpectraSim, equal modal energy density (modes in phase)",1785,8.93
+"SpectraSim, equal modal energy density (modes in phase)",1790,8.62
+"SpectraSim, equal modal energy density (modes in phase)",1795,8.5
+"SpectraSim, equal modal energy density (modes in phase)",1800,8.45
+"SpectraSim, equal modal energy density (modes in phase)",1805,8.44
+"SpectraSim, equal modal energy density (modes in phase)",1810,8.46
+"SpectraSim, equal modal energy density (modes in phase)",1815,8.53
+"SpectraSim, equal modal energy density (modes in phase)",1820,8.67
+"SpectraSim, equal modal energy density (modes in phase)",1825,9.03
+"SpectraSim, equal modal energy density (modes in phase)",1830,10.02
+"SpectraSim, equal modal energy density (modes in phase)",1835,10.02
+"SpectraSim, equal modal energy density (modes in phase)",1840,10.22
+"SpectraSim, equal modal energy density (modes in phase)",1845,10.44
+"SpectraSim, equal modal energy density (modes in phase)",1850,10.45
+"SpectraSim, equal modal energy density (modes in phase)",1855,9.49
+"SpectraSim, equal modal energy density (modes in phase)",1860,9.2
+"SpectraSim, equal modal energy density (modes in phase)",1865,9.32
+"SpectraSim, equal modal energy density (modes in phase)",1870,9.83
+"SpectraSim, equal modal energy density (modes in phase)",1875,11.81
+"SpectraSim, equal modal energy density (modes in phase)",1880,10.34
+"SpectraSim, equal modal energy density (modes in phase)",1885,9.16
+"SpectraSim, equal modal energy density (modes in phase)",1890,9.15
+"SpectraSim, equal modal energy density (modes in phase)",1895,9.56
+"SpectraSim, equal modal energy density (modes in phase)",1900,10.11
+"SpectraSim, equal modal energy density (modes in phase)",1905,9.6
+"SpectraSim, equal modal energy density (modes in phase)",1910,9.39
+"SpectraSim, equal modal energy density (modes in phase)",1915,9.2
+"SpectraSim, equal modal energy density (modes in phase)",1920,8.92
+"SpectraSim, equal modal energy density (modes in phase)",1925,8.8
+"SpectraSim, equal modal energy density (modes in phase)",1930,8.75
+"SpectraSim, equal modal energy density (modes in phase)",1935,9.16
+"SpectraSim, equal modal energy density (modes in phase)",1940,9.05
+"SpectraSim, equal modal energy density (modes in phase)",1945,8.97
+"SpectraSim, equal modal energy density (modes in phase)",1950,9.03
+"SpectraSim, equal modal energy density (modes in phase)",1955,9.28
+"SpectraSim, equal modal energy density (modes in phase)",1960,9.77
+"SpectraSim, equal modal energy density (modes in phase)",1965,10.36
+"SpectraSim, equal modal energy density (modes in phase)",1970,10.92
+"SpectraSim, equal modal energy density (modes in phase)",1975,13.51
+"SpectraSim, equal modal energy density (modes in phase)",1980,10.06
+"SpectraSim, equal modal energy density (modes in phase)",1985,9.36
+"SpectraSim, equal modal energy density (modes in phase)",1990,9.06
+"SpectraSim, equal modal energy density (modes in phase)",1995,8.92
+"SpectraSim, equal modal energy density (modes in phase)",2000,8.92
